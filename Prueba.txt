@@ -1,0 +1,23 @@
+
+#include <stdio.h>
+
+int main() {
+
+    int numero=10;
+    float promedio=8.5;
+    char letra='A';
+
+    // Verificamos el valor del numero
+    if(numero>=5){
+
+        numero++;
+
+        printf("El numero es mayor o igual a cinco");
+    }
+
+    for(int i=0;i<10;i++){
+        numero=numero+i;
+    }
+
+    return 0;
+}
